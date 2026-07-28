@@ -1,0 +1,148 @@
+:root {
+  --primary: #1f4d5a;
+  --secondary: #ff9f43;
+  --accent: #f7c59f;
+  --ink: #17313d;
+  --soft: #f6f7fb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+  background: linear-gradient(135deg, #fdfcfb 0%, #f7f2ea 100%);
+}
+
+h1, h2, h3, h4, .navbar-brand, .display-4 {
+  font-family: 'Playfair Display', serif;
+}
+
+.navbar {
+  background: linear-gradient(90deg, rgba(31,77,90,0.95), rgba(21,54,64,0.95));
+}
+
+.navbar .nav-link, .navbar .navbar-brand {
+  color: white !important;
+}
+
+.navbar .nav-link.active {
+  color: var(--accent) !important;
+}
+
+.brand-mark {
+  color: var(--secondary);
+  font-size: 1.3rem;
+}
+
+.hero-section {
+  position: relative;
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, rgba(8, 23, 31, 0.75), rgba(8, 23, 31, 0.3)), url('../20250729T1419-WEST-BANK-ORPHANAGE-1801677.jpg') center/cover no-repeat;
+  color: white;
+  overflow: hidden;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.14);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.16);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 18px 50px rgba(0,0,0,0.16);
+  animation: rise 1.2s ease-out;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(255, 159, 67, 0.18);
+  color: #ffe7c8;
+  border: 1px solid rgba(255, 159, 67, 0.4);
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -0.35rem;
+  width: 60%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--secondary), transparent);
+  border-radius: 999px;
+}
+
+.card-visual {
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.card-visual img {
+  transition: transform 0.6s ease;
+}
+
+.card-visual:hover img {
+  transform: scale(1.06);
+}
+
+.stat-block {
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 18px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.gallery-grid img:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 34px rgba(0,0,0,0.16);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.75s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.site-footer {
+  background: linear-gradient(90deg, #163542, #234d5e);
+  color: white;
+}
+
+.footer-link {
+  color: #ffe7c8;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: white;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
