@@ -9,7 +9,7 @@ include 'includes/header.php';
     <div class="col-lg-6">
       <span class="hero-badge">Our mission</span>
       <h1 class="display-5 fw-bold mb-3">A caring home that nurtures dignity and hope</h1>
-      <p class="lead text-muted">At TIMI STEIN'S ORPHANAGE, every child is seen as an individual with a story, a dream, and a future. We combine compassionate care with educational opportunities so that each young person can thrive with confidence.</p>
+      <p class="lead text-muted">At TIM STEIN'S ORPHANAGE, every child is seen as an individual with a story, a dream, and a future. We combine compassionate care with educational opportunities so that each young person can thrive with confidence.</p>
     </div>
     <div class="col-lg-6">
       <img src="assets/4228377Russian-Orphans1_pic.jpg" class="img-fluid rounded-4 shadow" alt="Children in the orphanage community">

@@ -9,7 +9,7 @@ include 'includes/header.php';
     <div class="col-lg-6">
       <span class="hero-badge">Plan your visit</span>
       <h1 class="display-5 fw-bold mb-3">Come see the warmth of the home in person</h1>
-      <p class="lead text-muted">We welcome visitors who want to experience the culture of care at TIMI STEIN'S ORPHANAGE. Tours are arranged to create a respectful and meaningful connection.</p>
+      <p class="lead text-muted">We welcome visitors who want to experience the culture of care at TIM STEIN'S ORPHANAGE. Tours are arranged to create a respectful and meaningful connection.</p>
     </div>
     <div class="col-lg-6">
       <img src="assets/5-1.jpg" class="img-fluid rounded-4 shadow" alt="Visiting the orphanage">

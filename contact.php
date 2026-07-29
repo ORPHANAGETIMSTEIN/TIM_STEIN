@@ -11,9 +11,9 @@ include 'includes/header.php';
       <h1 class="display-5 fw-bold mb-3">Let’s talk about how you can help</h1>
       <p class="lead text-muted">Whether you want to visit, volunteer, or support a program, we would love to hear from you.</p>
       <div class="card border-0 shadow-sm p-4 mt-4">
-        <p class="mb-2"><strong>Email:</strong> hello@timisteinsorphanage.org</p>
-        <p class="mb-2"><strong>Phone:</strong> +1 (555) 019-2048</p>
-        <p class="mb-0"><strong>Address:</strong> 14 Hope Avenue, Community District</p>
+        <p class="mb-2"><strong>Email:</strong> timsteinorphanagehome@gmail.com</p>
+        <p class="mb-2"><strong>Phone:</strong> +1 (828) 301-8555</p>
+        <p class="mb-0"><strong>Signal only:</strong> Phone calls and texts available on this number</p>
       </div>
     </div>
     <div class="col-lg-6">

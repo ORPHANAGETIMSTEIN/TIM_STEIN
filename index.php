@@ -11,7 +11,7 @@ include 'includes/header.php';
         <div class="col-lg-7 reveal">
           <div class="hero-card">
             <span class="hero-badge">A place of warmth, learning, and belonging</span>
-            <h1 class="display-4 fw-bold mb-3">Welcome to TIMI STEIN'S ORPHANAGE</h1>
+            <h1 class="display-4 fw-bold mb-3">Welcome to TIM STEIN'S ORPHANAGE</h1>
             <p class="lead mb-4">We bring children, families, and volunteers together through joyful care, creative learning, and a welcoming community spirit.</p>
             <div class="d-flex flex-wrap gap-3">
               <a class="btn btn-warning fw-semibold px-4" href="visit.php">Plan Your Visit</a>
